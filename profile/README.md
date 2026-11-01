@@ -21,11 +21,6 @@ Therefore our goals are:
 2. Keep it Free Forever(KIFF)
 3. With Open Governance, to maintain the first two Goals
 
-### What about the II
-- On some platforms [KIFF](https://opencollective.com/kiff) was taken so we added II, it means 2...
-- Or II means, ICE CREAM ICE CREAM, there you go.
-- Whatever you want, really.
-
 ## [KIFF](https://opencollective.com/kiff)'s Philosophy
 - Share & Work on Free Stuff
 - Keep it Free Forever (KIFF)
