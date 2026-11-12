@@ -1,5 +1,6 @@
 # Hi there we're [KIFF](https://opencollective.com/kiff) 👋
 We are KIFF, we might seem crazy, but:
+1. We're a [Collective](https://opencollective.com/kiff)
 1. We're starting up.
 2. We don't want to make a fuss.
 3. We don't know what we're doing.
@@ -29,19 +30,18 @@ Therefore our goals are:
 - Align to, [Open Collective's Guidelines](https://documentation.opencollective.com/our-organization/our-community-guidelines)
 
 ## Governance
-- KIFF is aiming to be a a [collective](https://opencollective.com/kiff).
+- KIFF is a [collective](https://opencollective.com/kiff).
 - We're working on more Open governance docs, and structure
 - We have no idea what we're doing.
 
 ## FUNDING
-  - [KIFF Collective Funds](https://opencollective.com/kiff)
-  - However, we're looking to build this slowly and without much fuss, so if it takes time it takes time.
-  - After all, we don't know what we're doing.
+- We only take funding through: [KIFF Collective Funds](https://opencollective.com/kiff)
+- We're looking to build this slowly and without much fuss, so if it takes time it takes time.
+- After all, we don't know what we're doing.
 
 ## AI
-- KIFF does not use Generative AI for **Art**.
-- KIFF does use Generative AI for **Code**, but follows a [policy](https://github.com/BasisVR/Basis/blob/developer/AI.md)
-- Attestation of the tools you use is expected.
+- KIFF Uses AI
+- Declaring what you're using is expected.
 
 ## Projects
 
