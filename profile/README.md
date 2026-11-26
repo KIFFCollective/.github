@@ -41,26 +41,3 @@ Therefore our goals are:
 
 ## AI
 - KIFF Uses AI
-- Declaring what you're using is expected.
-
-## Projects
-
-### [Trinity Nexus](https://trinity.nexus)
-
-Trinity Nexus, is designed to expose cross-modal sentiment analysis at a deeper level than language. We look for feelings about a topic:
-
-- Bouba - You have Affinity for the question.
-- Kiki - You have Friction for the question.
-- SoSo - You have apathy for the question.
-
-Our hypothesis is that, by showing how we all don't think alike, we can start to reason about our collective journey.
-
-Read more on its [website](https://trinity.nexus)
-
-#### Tech Stack
-- Cloudflare
-  - Workers
-  - KV
-  - D1
-  - Vectorize
-- HTML & JS
