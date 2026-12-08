@@ -1,14 +1,9 @@
-# Hi there we're [KIFF](https://opencollective.com/kiff) 👋
-We are KIFF, we might seem crazy, but:
-1. We're a [Collective](https://opencollective.com/kiff)
-1. We're starting up.
-2. We don't want to make a fuss.
-3. We don't know what we're doing.
+# Hi there we're [KIFF](https://kiff.website) 👋
 
-## What is [KIFF](https://opencollective.com/kiff)
+## What is KIFF?
 A group of like minded individuals working for the goals of KIFF. 
 
-## Goals of [KIFF](https://opencollective.com/kiff)
+## Goals
 The goals of KIFF are easily understood, by understanding it's name, which is a play on abbreviations
 
 - KIFF means Knowledge is Free Forever
@@ -16,28 +11,17 @@ The goals of KIFF are easily understood, by understanding it's name, which is a 
 - KIFF means KEEP IT FREE FOREVER.
 - KIFF means KIFF IS FREE FOREVER.
 - Etc.
-
+- 
 Therefore our goals are:
 1. Share & Work on Free Stuff
 2. Keep it Free Forever(KIFF)
 3. With Open Governance, to maintain the first two Goals
 
-## [KIFF](https://opencollective.com/kiff)'s Philosophy
-- Share & Work on Free Stuff
-- Keep it Free Forever (KIFF)
-
 ### Community Guidelines
-- Align to, [Open Collective's Guidelines](https://documentation.opencollective.com/our-organization/our-community-guidelines)
-
-## Governance
-- KIFF is a [collective](https://opencollective.com/kiff).
-- We're working on more Open governance docs, and structure
-- We have no idea what we're doing.
+- We align to, [Open Collective's Guidelines](https://documentation.opencollective.com/our-organization/our-community-guidelines)
 
 ## FUNDING
 - We only take funding through: [KIFF Collective Funds](https://opencollective.com/kiff)
-- We're looking to build this slowly and without much fuss, so if it takes time it takes time.
-- After all, we don't know what we're doing.
 
 ## AI
 - KIFF Uses AI
